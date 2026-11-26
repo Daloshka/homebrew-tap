@@ -1,6 +1,6 @@
 cask "librium" do
-  version "0.6.0"
-  sha256 "a0e4c219620194e393689c81b9487ebb9a28395962814a0cdeb10753d1b9459c"
+  version "0.7.0"
+  sha256 "670c82a0c197d290017210e1e64b8fb304ab8c758d3a4ddcad2a7fad2002062b"
 
   url "https://github.com/Daloshka/Librium/releases/download/v#{version}/Librium-#{version}-arm64.dmg"
   name "Librium"
